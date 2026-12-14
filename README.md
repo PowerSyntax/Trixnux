@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/trixnux-logo.svg" width="160" alt="Logo oficial de Trixnux"/>
-
 <img width="100%" alt="Trixnux — Kernel x86" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Trixnux&fontSize=76&fontColor=ffffff&animation=fadeIn&desc=Kernel%20x86%20%7C%200.7.4&descSize=18&descAlignY=72"/>
 
 **Un kernel experimental escrito desde cero en C y Assembly.**
